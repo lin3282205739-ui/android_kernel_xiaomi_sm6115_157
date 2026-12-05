@@ -1,8 +1,8 @@
 # SPDX-License-Identifier: GPL-2.0
 VERSION = 4
 PATCHLEVEL = 19
-SUBLEVEL = 325
-EXTRAVERSION =
+SUBLEVEL = 157
+EXTRAVERSION = -perf-g91af8c1e5786-dirty
 NAME = "People's Front"
 
 # *DOCUMENTATION*
