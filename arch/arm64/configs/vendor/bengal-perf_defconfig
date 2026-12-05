@@ -709,3 +709,9 @@ CONFIG_KSU_MANUAL_HOOK_AUTO_INPUT_HOOK=y
 CONFIG_DEBUG_KERNEL=y
 CONFIG_KALLSYMS=y
 CONFIG_KALLSYMS_ALL=y
+
+# === Lime device config (merged from vendor/xiaomi/lime.config) ===
+CONFIG_BOARD_LIME=y
+
+# NFC
+CONFIG_NFC_ST21NFC=y
